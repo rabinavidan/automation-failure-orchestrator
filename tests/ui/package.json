@@ -9,9 +9,9 @@
     "report": "playwright show-report test-results/html"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
+    "@axe-core/playwright": "4.14.1",
     "@orchestrator/playwright-reporter": "*",
-    "@playwright/test": "1.62.1",
-    "typescript": "^5.5.0"
+    "@playwright/test": "1.65.1",
+    "typescript": "^7.0.2"
   }
 }
